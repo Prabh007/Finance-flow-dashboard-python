@@ -1,0 +1,13 @@
+FinanceFlow Export
+Saved: 2025-12-30 12:31:55
+------------------------------------------------------------------------
+[INCOME]  2025-12-30  IT                      $3,200.00  (id=cc5a80b1783643b9867fcfd71da7aa6c)
+[INCOME]  2025-12-30  Teaching                $1,800.00  (id=3dd6b06e50634bf6ad4b68b95aa1e907)
+[EXPENSE] 2025-12-30  Rent                 Rent            $1,000.00  (id=cb2a7f2f9a0d4ee2b3c316f86a33cd1a)
+[EXPENSE] 2025-12-30  Water                Utilities         $500.00  (id=8cd2b77fd35c430c8240d201768e33b9)
+[EXPENSE] 2025-12-30  Grocery              Food              $300.00  (id=017fc1532265449784f1df0caa8ee1c8)
+[EXPENSE] 2025-12-30  Shopping             Shopping          $300.00  (id=e07ab714421145d78eba5a1f0b06cb4e)
+------------------------------------------------------------------------
+Total Income:        $5,000.00
+Total Expenses:      $2,100.00
+Remaining Balance:   $2,900.00

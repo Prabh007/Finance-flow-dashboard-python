@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {
+      "id": "cc5a80b1783643b9867fcfd71da7aa6c",
+      "type": "income",
+      "source": "IT",
+      "amount": 3200.0,
+      "date": "2025-12-30"
+    },
+    {
+      "id": "3dd6b06e50634bf6ad4b68b95aa1e907",
+      "type": "income",
+      "source": "Teaching",
+      "amount": 1800.0,
+      "date": "2025-12-30"
+    },
+    {
+      "id": "cb2a7f2f9a0d4ee2b3c316f86a33cd1a",
+      "type": "expense",
+      "description": "Rent",
+      "category": "Rent",
+      "amount": 1000.0,
+      "date": "2025-12-30"
+    },
+    {
+      "id": "8cd2b77fd35c430c8240d201768e33b9",
+      "type": "expense",
+      "description": "Water",
+      "category": "Utilities",
+      "amount": 500.0,
+      "date": "2025-12-30"
+    },
+    {
+      "id": "017fc1532265449784f1df0caa8ee1c8",
+      "type": "expense",
+      "description": "Grocery",
+      "category": "Food",
+      "amount": 300.0,
+      "date": "2025-12-30"
+    },
+    {
+      "id": "e07ab714421145d78eba5a1f0b06cb4e",
+      "type": "expense",
+      "description": "Shopping",
+      "category": "Shopping",
+      "amount": 300.0,
+      "date": "2025-12-30"
+    }
+  ]
+}
